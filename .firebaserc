@@ -1,0 +1,6 @@
+{
+  "projects": {
+    "default": "esp32-dht22-afccc"
+  }
+}
+

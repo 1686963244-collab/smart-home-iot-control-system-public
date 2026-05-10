@@ -1,0 +1,40 @@
+# Local secrets
+esp32/secrets.h
+web-dashboard/.env
+.env
+
+# Arduino / PlatformIO build output
+.pio/
+.vscode/
+*.bin
+*.elf
+*.map
+
+# Node / Vite
+.npm-cache/
+web-dashboard/node_modules/
+web-dashboard/dist/
+web-dashboard/.vite/
+web-dashboard/.npm-cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+web-dashboard/*.log
+firebase-debug.log
+firebase-debug.*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+# Local secret files
+esp32/secrets.h
+web-dashboard/.env
+
+# Dependencies and build output
+web-dashboard/node_modules/
+web-dashboard/dist/
+test
+.firebase/
